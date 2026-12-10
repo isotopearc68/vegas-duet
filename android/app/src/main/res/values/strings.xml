@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vegas Duet</string>
+    <string name="app_title">VEGAS DUET</string>
+
+    <string name="splash_tagline">CALL AND RESPONSE ON THE NEON STAGE</string>
+    <string name="splash_loading">LOADING</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_play_again">PLAY AGAIN</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_rules">RULES</string>
+    <string name="cta_settings">SETTINGS</string>
+    <string name="cta_tap">TAP</string>
+    <string name="cta_go">GO</string>
+    <string name="cta_next_duet">NEXT DUET</string>
+    <string name="cta_finish_set">FINISH SET</string>
+    <string name="cta_ready">READY</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_end_set">END SET</string>
+    <string name="cta_reset_record">RESET CLUB RECORD</string>
+    <string name="cta_reset">RESET</string>
+    <string name="cta_cancel">CANCEL</string>
+
+    <string name="menu_hint">TAP THE PADS ON THE BEAT</string>
+    <string name="menu_mode_label">STAGE MODE</string>
+    <string name="menu_caption_practice">PRACTICE PARTNER</string>
+    <string name="menu_caption_duet">DUET - PASS THE PHONE</string>
+    <string name="menu_tile_stage_set">STAGE SET</string>
+    <string name="menu_tile_stage_set_value">5 DUETS</string>
+    <string name="menu_tile_tempo">TEMPO</string>
+
+    <string name="mode_practice">PRACTICE</string>
+    <string name="mode_duet">DUET</string>
+
+    <string name="tempo_lounge">LOUNGE</string>
+    <string name="tempo_club">CLUB</string>
+    <string name="tempo_afterhours">AFTERHOURS</string>
+
+    <string name="partner_steady">STEADY</string>
+    <string name="partner_showoff">SHOWOFF</string>
+
+    <string name="stat_best_score">BEST SCORE</string>
+    <string name="stat_accuracy">ACCURACY</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_chain">CHAIN</string>
+    <string name="stat_notes">NOTES</string>
+    <string name="stat_perfect">PERFECT NOTES</string>
+    <string name="stat_best_chain">BEST CHAIN</string>
+    <string name="stat_clean">CLEAN ANSWERS</string>
+
+    <string name="label_best">BEST %1$s</string>
+    <string name="label_spotlight">SPOTLIGHT LANE %1$d</string>
+    <string name="label_duet_progress">DUET %1$d / %2$d</string>
+    <string name="value_percent">%1$d%%</string>
+    <string name="value_chain">x%1$s</string>
+    <string name="value_notes">%1$d/%2$d</string>
+    <string name="value_fraction">%1$d/%2$d</string>
+
+    <string name="phase_ready">STAGE READY</string>
+    <string name="phase_lead">LEAD - RECORD</string>
+    <string name="phase_handoff">PASS THE PHONE</string>
+    <string name="phase_response">RESPONSE - ANSWER</string>
+    <string name="phase_reveal">STAGE REVEAL</string>
+
+    <string name="hint_idle">TAP TO OPEN THE BAR AND START THE DUET</string>
+    <string name="hint_lead">THE LEAD PHRASE LANDS ON FOUR OF THE EIGHT STEPS</string>
+    <string name="hint_response">ANSWER IN THE EMPTY SLOTS OF THE LOWER ROW</string>
+    <string name="hint_handoff">HAND THE PHONE TO THE SECOND PERFORMER</string>
+    <string name="hint_reveal">WATCH THE COMBINED PATTERN</string>
+
+    <string name="verdict_perfect">PERFECT</string>
+    <string name="verdict_tight">TIGHT</string>
+    <string name="verdict_loose">LOOSE</string>
+    <string name="verdict_offbeat">OFF-BEAT</string>
+    <string name="verdict_collision">COLLISION</string>
+    <string name="verdict_wrong_row">WRONG ROW</string>
+
+    <string name="handoff_title">PASS THE PHONE</string>
+    <string name="handoff_subtitle">PLAYER 2 - YOUR ANSWER</string>
+
+    <string name="outcome_encore">SET ENCORE</string>
+    <string name="outcome_house_lights">HOUSE LIGHTS UP</string>
+    <string name="outcome_stage_fault">STAGE FAULT</string>
+    <string name="result_new_record">NEW CLUB RECORD</string>
+    <string name="result_recap">THE DUET IN ONE GLANCE</string>
+    <string name="result_empty">NO NOTES LANDED ON THE BEAT THIS TIME</string>
+
+    <string name="rules_title">STAGE RULES</string>
+    <string name="rules_subtitle">CALL - RESPONSE - REVEAL</string>
+    <string name="rules_timing_title">TIMING WINDOWS</string>
+    <string name="rules_spark_note">A COLLISION OR A WRONG ROW COSTS A SPARK</string>
+    <string name="timing_perfect">PERFECT %1$d MS</string>
+    <string name="timing_tight">TIGHT %1$d MS</string>
+    <string name="timing_loose">LOOSE %1$d MS</string>
+
+    <string name="rule_one_title">1 CALL</string>
+    <string name="rule_one_body">The lead taps four notes on the upper row</string>
+    <string name="rule_one_detail">In practice mode the club partner plays the lead for you. In duet mode player one records it.</string>
+    <string name="rule_two_title">2 RESPONSE</string>
+    <string name="rule_two_body">The answer lands in the empty slots, never on a lead note</string>
+    <string name="rule_two_detail">A note on a step the lead already filled is a collision. A tap on the dimmed upper row is a wrong row.</string>
+    <string name="rule_three_title">3 STAGE</string>
+    <string name="rule_three_body">The stage replays both phrases and scores every note</string>
+    <string name="rule_three_detail">Notes in the spotlight lane pay double. Consecutive perfect notes build the encore chain up to three times.</string>
+
+    <string name="settings_title">STAGE SETTINGS</string>
+    <string name="settings_subtitle">TUNE THE CLUB NIGHT</string>
+    <string name="setting_tempo">STARTING TEMPO</string>
+    <string name="setting_tempo_hint">The beat of the first duet</string>
+    <string name="setting_partner">PARTNER LEVEL</string>
+    <string name="setting_partner_hint">How the club partner spreads its notes</string>
+    <string name="setting_handoff">HANDOFF PAUSE</string>
+    <string name="setting_handoff_hint">Show the pass card between phases in duet mode</string>
+    <string name="setting_record">CLUB RECORD</string>
+    <string name="settings_note">Every option is stored on this device only</string>
+
+    <string name="pause_title">STAGE HOLD</string>
+    <string name="pause_body">The bar is frozen. Resume the same step or end the set now.</string>
+    <string name="reset_title">RESET RECORD</string>
+    <string name="reset_body">This clears the best score, the accuracy and the best chain.</string>
+
+    <string name="state_selected">selected</string>
+    <string name="state_not_selected">not selected</string>
+    <string name="state_on">on</string>
+    <string name="state_off">off</string>
+    <string name="state_sparks">%1$d of %2$d sparks left</string>
+    <string name="state_lead_row">lead row pad</string>
+    <string name="state_response_row">response row pad</string>
+
+    <string name="cd_stage_emblem">Stage emblem</string>
+    <string name="cd_record_emblem">Club record emblem</string>
+    <string name="cd_lead_pad">Lead row pad</string>
+    <string name="cd_response_pad">Response row pad</string>
+    <string name="cd_pause">Pause the set</string>
+    <string name="cd_open_pause">Open the stage hold</string>
+    <string name="cd_back_to_menu">Back to menu</string>
+</resources>
